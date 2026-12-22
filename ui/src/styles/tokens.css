@@ -1,0 +1,74 @@
+:root {
+  --z-bg: #030305;
+  --z-cream: #f5efe6;
+  --z-muted: #8a8380;
+  --z-dim: #4c4846;
+  --z-wine: #7f1d1d;
+  --z-crimson: #991b1b;
+  --z-scarlet: #dc2626;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--z-bg);
+  color: var(--z-cream);
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  user-select: none;
+  touch-action: none;
+}
+
+.zephyr-canvas {
+  background:
+    radial-gradient(56% 52% at 50% 0%, rgba(127, 29, 29, 0.22) 0%, rgba(45, 8, 12, 0.08) 48%, rgba(3, 3, 5, 0) 78%),
+    radial-gradient(38% 36% at 12% 92%, rgba(245, 239, 230, 0.04) 0%, rgba(0, 0, 0, 0) 70%),
+    radial-gradient(40% 38% at 88% 90%, rgba(153, 27, 27, 0.14) 0%, rgba(0, 0, 0, 0) 72%),
+    #030305;
+}
+
+.glass-pill {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.085) 0%, rgba(255, 255, 255, 0.028) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 6px 18px rgba(0, 0, 0, 0.45);
+}
+
+.glass-track {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.075) 0%, rgba(255, 255, 255, 0.022) 55%, rgba(255, 255, 255, 0.035) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    inset 0 -10px 22px rgba(0, 0, 0, 0.5),
+    0 12px 28px rgba(0, 0, 0, 0.55);
+  contain: layout style paint;
+}
+
+.glass-knob {
+  background: linear-gradient(180deg, rgba(44, 44, 52, 0.96) 0%, rgba(18, 18, 22, 0.98) 100%);
+  border: 1px solid rgba(245, 239, 230, 0.48);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.28),
+    0 6px 18px rgba(0, 0, 0, 0.72);
+  will-change: transform;
+}
+
+.glass-sheet {
+  background: linear-gradient(180deg, rgba(16, 16, 20, 0.96) 0%, rgba(8, 8, 11, 0.98) 100%);
+  border-left: 1px solid rgba(255, 255, 255, 0.10);
+  box-shadow: -16px 0 42px rgba(0, 0, 0, 0.75);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}

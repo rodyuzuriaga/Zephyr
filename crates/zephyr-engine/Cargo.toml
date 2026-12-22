@@ -1,0 +1,15 @@
+[package]
+name = "zephyr-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+chrono.workspace = true
+parking_lot.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+zephyr-protocol = { path = "../zephyr-protocol" }
+
+[dev-dependencies]
+tokio.workspace = true

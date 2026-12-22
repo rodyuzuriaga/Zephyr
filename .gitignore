@@ -1,0 +1,12 @@
+target/
+dist/
+ui/node_modules/
+ui/dist/
+src-tauri/gen/
+*.apk
+*.apk.idsig
+*.exe
+*.keystore
+*.jks
+.DS_Store
+Thumbs.db
